@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ODS 10</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="abertura" id="abertura">
+  <h1>Se todos somos iguais, por que nem todos têm as mesmas oportunidades?</h1>
+  <button onclick="entrarSite()">Descubra</button>
+</section>
+
+<main id="site" class="escondido">
+
+<header>
+  <h1>ODS 10</h1>
+  <p>Redução das Desigualdades</p>
+
+  <nav>
+    <a href="#desigualdades">Desigualdades</a>
+    <a href="#problemas">Problemas</a>
+    <a href="#metas">Metas</a>
+    <a href="#ajudar">Como ajudar</a>
+    <a href="#loteria">Loteria</a>
+    <a href="#mural">Mural</a>
+  </nav>
+</header>
+
+<section class="logo-container">
+    <img src="logo-ods10.png" alt="Logo ODS 10" class="logo-ods">
+
+    <div class="texto-logo">
+        <h2>ODS 10 – Redução das Desigualdades</h2>
+
+        <p>
+            A ODS 10 busca promover uma sociedade mais justa,
+            reduzindo as desigualdades sociais, econômicas e políticas,
+            garantindo oportunidades para todas as pessoas.
+        </p>
+    </div>
+</section>
+
+
+
+<section id="desigualdades">
+  <h2>Quais desigualdades existem no mundo?</h2>
+
+  <div class="cards">
+    <div class="card" onclick="abrirDetalhe(this)">
+      <h3>Desigualdade de renda</h3>
+      <p class="detalhe">Acontece quando poucas pessoas concentram muita riqueza, enquanto outras vivem com poucos recursos.</p>
+    </div>
+
+    <div class="card" onclick="abrirDetalhe(this)">
+      <h3>Desigualdade educacional</h3>
+      <p class="detalhe">Ocorre quando nem todos têm acesso à escola de qualidade, materiais, tecnologia e oportunidades.</p>
+    </div>
+
+    <div class="card" onclick="abrirDetalhe(this)">
+      <h3>Desigualdade na saúde</h3>
+      <p class="detalhe">Muitas pessoas têm dificuldade para conseguir atendimento médico, remédios e tratamentos.</p>
+    </div>
+  </div>
+</section>
+
+<section id="problemas">
+  <h2>Problemas causados pela desigualdade</h2>
+
+  <div class="cards">
+    <div class="card" onclick="abrirDetalhe(this)">
+      <h3>Aumento da pobreza</h3>
+      <p class="detalhe">A falta de oportunidades dificulta o acesso a emprego, estudo, moradia e alimentação.</p>
+    </div>
+
+    <div class="card" onclick="abrirDetalhe(this)">
+      <h3>Violência</h3>
+      <p class="detalhe">A exclusão social pode aumentar conflitos, insegurança e criminalidade.</p>
+    </div>
+
+    <div class="card" onclick="abrirDetalhe(this)">
+      <h3>Preconceito</h3>
+      <p class="detalhe">Grupos vulneráveis podem sofrer discriminação por origem, renda, gênero ou deficiência.</p>
+    </div>
+  </div>
+</section>
+
+<section id="metas">
+  <h2>Metas da ODS 10</h2>
+
+  <div class="cards">
+    <div class="card" onclick="abrirDetalhe(this)">
+      <h3>Inclusão social</h3>
+      <p class="detalhe">Garantir que todas as pessoas participem da sociedade com dignidade.</p>
+    </div>
+
+    <div class="card" onclick="abrirDetalhe(this)">
+      <h3>Igualdade de oportunidades</h3>
+      <p class="detalhe">Criar condições para que todos possam estudar, trabalhar e crescer.</p>
+    </div>
+
+    <div class="card" onclick="abrirDetalhe(this)">
+      <h3>Migração segura</h3>
+      <p class="detalhe">Garantir respeito e proteção para pessoas que precisam mudar de país ou região.</p>
+    </div>
+  </div>
+</section>
+
+<section id="ajudar">
+  <h2>Como podemos ajudar?</h2>
+
+  <div class="cards">
+    <div class="card" onclick="abrirDetalhe(this)">
+      <h3>Combater preconceitos</h3>
+      <p class="detalhe">Respeitar as diferenças e não espalhar discriminação.</p>
+    </div>
+
+    <div class="card" onclick="abrirDetalhe(this)">
+      <h3>Apoiar projetos sociais</h3>
+      <p class="detalhe">Ajudar iniciativas que oferecem educação, comida, roupas e apoio.</p>
+    </div>
+
+    <div class="card" onclick="abrirDetalhe(this)">
+      <h3>Compartilhar informação</h3>
+      <p class="detalhe">Falar sobre desigualdade ajuda mais pessoas a entenderem o problema.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Curiosidades e dados</h2>
+  <p>
+    A desigualdade afeta o acesso à educação, saúde, emprego, moradia, internet e segurança.
+    Reduzir essas diferenças é essencial para criar uma sociedade mais justa.
+  </p>
+</section>
+
+<section id="loteria">
+  <h2>Loteria do Nascimento</h2>
+  <p>Clique no botão e descubra uma realidade possível.</p>
+
+  <button onclick="sortearNascimento()">Descobrir onde eu nasceria</button>
+
+  <div id="resultadoLoteria" class="resultado"></div>
+</section>
+
+<section id="mural">
+  <h2>Mural de Compromisso</h2>
+  <p>O que você faria para reduzir as desigualdades?</p>
+
+  <input type="text" id="nome" placeholder="Seu nome">
+  <textarea id="frase" placeholder="Digite sua frase"></textarea>
+  <button onclick="adicionarFrase()">Enviar compromisso</button>
+
+  <div id="listaFrases" class="mural"></div>
+</section>
+
+<section class="conclusao">
+  <h2>Conclusão</h2>
+  <p>
+    A ODS 10 nos lembra que reduzir desigualdades é construir um mundo mais justo.
+    Cada pessoa pode fazer sua parte respeitando as diferenças, combatendo o preconceito
+    e ajudando a criar oportunidades para todos.
+  </p>
+</section>
+
+</main>
+
+<footer class="copyrite">
+    <p>© 2026 Alessandro Jr. • Projeto ODS 10 - Redução das Desigualdades</p>
+</footer>
+
+<script>
+function entrarSite() {
+  document.getElementById("abertura").style.display = "none";
+  document.getElementById("site").classList.remove("escondido");
+}
+
+function abrirDetalhe(card) {
+  card.classList.toggle("ativo");
+}
+
+function sortearNascimento() {
+  const opcoes = [
+    {
+      titulo: "Você nasceu em um país desenvolvido.",
+      ensino: "Alta chance de concluir o ensino médio",
+      vida: "Expectativa de vida alta",
+      internet: "Acesso fácil à internet",
+      renda: "Renda média alta"
+    },
+    {
+      titulo: "Você nasceu em uma região com alto índice de pobreza.",
+      ensino: "Baixa chance de concluir o ensino médio",
+      vida: "Expectativa de vida menor",
+      internet: "Acesso limitado à internet",
+      renda: "Renda média baixa"
+    },
+    {
+      titulo: "Você nasceu em uma região com poucas oportunidades.",
+      ensino: "Chance média de concluir os estudos",
+      vida: "Expectativa de vida média",
+      internet: "Acesso irregular à internet",
+      renda: "Renda média baixa"
+    }
+  ];
+
+  const sorteio = opcoes[Math.floor(Math.random() * opcoes.length)];
+
+  document.getElementById("resultadoLoteria").innerHTML = `
+    <h3>${sorteio.titulo}</h3>
+    <p><strong>Chance de concluir o ensino médio:</strong> ${sorteio.ensino}</p>
+    <p><strong>Expectativa de vida:</strong> ${sorteio.vida}</p>
+    <p><strong>Acesso à internet:</strong> ${sorteio.internet}</p>
+    <p><strong>Renda média:</strong> ${sorteio.renda}</p>
+  `;
+}
+
+</script>
+
+<script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/12.14.0/firebase-app.js";
+
+    import {
+        getDatabase,
+        ref,
+        push,
+        onValue
+    } from "https://www.gstatic.com/firebasejs/12.14.0/firebase-database.js";
+
+    const firebaseConfig = {
+        apiKey: "AIzaSyD6xSwzYA1llbhpSQEHUI2oCZlrQKKR-Es",
+        authDomain: "ods10-mural.firebaseapp.com",
+        databaseURL: "https://ods10-mural-default-rtdb.firebaseio.com",
+        projectId: "ods10-mural",
+        storageBucket: "ods10-mural.firebasestorage.app",
+        messagingSenderId: "322901152839",
+        appId: "1:322901152839:web:d45a7006d86f1151e94d62"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const database = getDatabase(app);
+
+    // Adicionar frase ao Firebase
+    window.adicionarFrase = function () {
+        const nome = document.getElementById("nome").value.trim();
+        const frase = document.getElementById("frase").value.trim();
+
+        if (nome === "" || frase === "") {
+            alert("Preencha seu nome e sua frase.");
+            return;
+        }
+
+        push(ref(database, "mural"), {
+            nome: nome,
+            frase: frase
+        });
+
+        document.getElementById("nome").value = "";
+        document.getElementById("frase").value = "";
+    };
+
+    // Mostrar todas as frases em tempo real
+    onValue(ref(database, "mural"), (snapshot) => {
+        const lista = document.getElementById("listaFrases");
+
+        lista.innerHTML = "";
+
+        snapshot.forEach((childSnapshot) => {
+            const dados = childSnapshot.val();
+
+            lista.innerHTML += `
+                <div class="frase-card">
+                    <p>"${dados.frase}"</p>
+                    <span>- ${dados.nome}</span>
+                </div>
+            `;
+        });
+    });
+</script>
+
+</body>
+</html>
